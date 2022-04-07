@@ -10,10 +10,10 @@ Install two packages:
 - `RxBim.Application.Revit` - `dotnet add package RxBim.Application.Revit`.
 - `RxBim.Di.SimpleInjector` - `dotnet add package RxBim.Di.SimpleInjector`.
 
-Create a class, e.g. `MyApp`, which inherits `RxBimApplication` class. The class should contains two
+Create a class, e.g. `MyApp`, which inherits the `RxBimApplication` class. The class should contains two
 methods `public PluginResult Start()` and `public PluginResult Shutdown()`
-(if you don't create any or both methods you will take an error at compile time, look for
-[ReactiveBIM Analyzers](Analysers.md)).
+(if you don't create any or both methods you will take an error at compile time, look at
+[ReactiveBIM Analyzers](Analysers.md)) section.
 Look forward for example class:
 
  ```csharp
@@ -47,9 +47,9 @@ Install two packages:
 - `RxBim.Command.Revit` - `dotnet add package RxBim.Command.Revit`.
 - `RxBim.Di.SimpleInjector` - `dotnet add package RxBim.Di.SimpleInjector`.
 
-Create a class, e.g. `MyApp`, which inherits `RxBimCommand` class. The class should contains two
+Create a class, e.g. `MyApp`, which inherits the `RxBimCommand` class. The class should contains two
 methods `public PluginResult ExecuteCommand()`(if you don't create method you will take an
-error at compile time, look for [ReactiveBIM Analyzers](Analysers.md)). Look at example class:
+error at compile time, look at [ReactiveBIM Analyzers](Analysers.md)) section. Look at example class:
 
  ```csharp
 using Autodesk.Revit.Attributes;
