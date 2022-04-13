@@ -47,7 +47,7 @@ public class Tests
         /*
          or use:
          testingDiConfigurator.Configure(typeof(ITestService).Assembly);
-         if are using real configuration from the application.
+         if you are using real configuration from the application.
          */
 
         _container = testingDiConfigurator.Container;
