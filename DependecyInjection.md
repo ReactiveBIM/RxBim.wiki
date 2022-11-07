@@ -63,7 +63,7 @@ public class MyCmd : RxBimCommand
 If you want to use another implementation of DI container you must specify it in two steps:
 
 - Implement the `IContainer` interface.
-- Implement the `IContainerProvider` interface to specify the framework how to initialize the container.
+- Implement the `IContainerResolver` interface to specify the framework how to initialize the container.
 
 ## Transactions
 

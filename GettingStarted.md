@@ -35,7 +35,7 @@ If you want bootstrap your project manually look at special [topic](ManualBootst
 
 Read more about:
 
-- [Dependency injection](DependecyInjectio.md)
+- [Dependency injection](DependecyInjection.md)
 - How you can [configure](Configuration.md) you application or command
 - Adding [logs](Logs.md)
 - [Testing](Testing.md)
