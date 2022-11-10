@@ -36,12 +36,11 @@ By default the framework register some CAD/BIM dependent objects in the containe
 
 #### For Autodesk Autocad applications:
 
-- DocumentManager
+- [DocumentCollection](https://help.autodesk.com/view/OARX/2022/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_DocumentCollection)
 
 ## The application configuration
 
-The framework provides access to configuration like in ASP.NET Core applications. You can use one or
-more [configuration providers](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-6.0#cp)
+The framework provides access to configuration like in ASP.NET Core applications. You can use any of [configuration providers](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-6.0#cp)
 .
 
 ### Default configuration
