@@ -10,7 +10,7 @@ The framework provides an API for running integration tests for Autodesk Revit. 
 Create a new [NUnit](https://nunit.org/) test project: `dotnet new nunit -f net472`. Install additional packages:
 
 - RevitTestFramework - `dotnet add package RevitTestFramework`.
-- RxBim.Di.SimpleInjector - `dotnet add package RxBim.Di.SimpleInjector`.
+- RxBim.Di.SimpleInjector - `dotnet add package RxBim.Di.SimpleInjector` (or any implementation `IContainer`).
 - RxBim.Di.Testing.Revit - `dotnet add package RxBim.Di.Testing.Revit`.
 
 Create a test Revit model, e.g. `model.rvt`, and put it in the test project. Setup the project to copy the model in
