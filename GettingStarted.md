@@ -41,5 +41,5 @@ Read more about:
 - [Testing](Testing.md)
 - Integrating into [UI](UI.md) of CAD/BIM software
 - Using [transactions](Transactions.md)
-- Using [additional service and helper](Shared.md) for your CAD/BIM software
+- Using [additional services and helpers](Tools.md) for your CAD/BIM software
 - [Build automation](Nuke.md) utilities
