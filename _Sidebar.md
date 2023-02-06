@@ -1,5 +1,5 @@
-﻿- [Home](Home.md)
-- [Getting started](GettingStarted.md)
+﻿- [Home](https://github.com/ReactiveBIM/RxBim/wiki)
+- [Getting started](https://github.com/ReactiveBIM/RxBim/wiki/GettingStarted)
 - [Manual bootstrapping](ManualBootstraping.md)
 - [Analyzers](Analysers.md)
 - [Configuration](Configuration.md)
