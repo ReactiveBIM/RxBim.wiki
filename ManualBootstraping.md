@@ -1,5 +1,4 @@
-﻿# Manual bootstrapping
-## Creating Autodesk Revit applications
+﻿## Creating Autodesk Revit applications
 
 Create a class library project for target framework `.Net Framework 4.7.2` (or later):
 

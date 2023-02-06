@@ -1,5 +1,3 @@
-# Configuration
-
 ## The DI container configuration
 
 The framework provides access for configuration dependencies in the [DI container](DependecyInjection.md). You should

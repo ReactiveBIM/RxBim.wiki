@@ -1,6 +1,4 @@
-﻿# Dependency injection
-
-The framework provides access to a DI container with `IContainer` abstraction. Currently the framework provides two
+﻿The framework provides access to a DI container with `IContainer` abstraction. Currently the framework provides two
 implementation of `IContainer`:
 
 - [**Simple Injector**](https://simpleinjector.org/)

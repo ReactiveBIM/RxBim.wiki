@@ -1,5 +1,3 @@
-# UI integration
-
 The most CAD/BIM software provides an access to the UI for adding custom menus, buttons and so on. The framework
 provides the abstraction for that. You can easily add your own controls using the json configuration or the fluent API.
 

@@ -1,4 +1,4 @@
-# Build automation
+## Build automation
 
 The framework provides the automation tools for building and publishing plugin packages. The framework
 uses [Nuke.Build](https://nuke.build/) to automate building and publishing process.

@@ -1,5 +1,3 @@
-# Testing
-
 The framework provides an API for running integration tests for Autodesk Revit. The framework uses the
 [RevitTestFramework](https://github.com/DynamoDS/RevitTestFramework) for running integration tests.
 

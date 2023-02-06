@@ -1,4 +1,4 @@
-# Logging for ReactiveBim plugins
+## Logging for ReactiveBim plugins
 
 The framework supports a logging API. As a logging library we use [Serilog](https://serilog.net/).
 
