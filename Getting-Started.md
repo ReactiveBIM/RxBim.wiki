@@ -1,5 +1,3 @@
-﻿# Getting started
-
 ReactiveBIM framework allows you easy way for starting developing in your CAD/BIM software. You should make a few steps:
 
 #### Create a new solution
