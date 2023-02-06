@@ -24,7 +24,7 @@ with `nuke <targetName>` command, e.g `nuke compile`.
 ### Targets for testing
 
 - Test - runs all unit tests from a solution.
-- (in future) IntegrationTests - runs all integration tests from a solution. Look more in [testing](Testing.md) section.
+- (in future) IntegrationTests - runs all integration tests from a solution. Look more in [testing](https://github.com/ReactiveBIM/RxBim/wiki/Testing) section.
 
 ### Targets for publishing
 

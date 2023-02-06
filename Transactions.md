@@ -1,5 +1,3 @@
-# Transactions
-
 The framework provides a transaction functionality. This feature gives a developer the opportunity to write less code.
 Today the transactions functionality available for Autodesk Revit and Autodesk Autocad.
 

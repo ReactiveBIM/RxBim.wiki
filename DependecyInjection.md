@@ -15,7 +15,7 @@ To use one of this implementations just install the corresponding package:
 ## Usage
 
 All requestable services must be registered in a plugin configuration except base objects which provides current CAD/BIM
-software, look at [configuration](Configuration.md) section.
+software, look at [configuration](https://github.com/ReactiveBIM/RxBim/wiki/Configuration) section.
 
 ### Applications
 
@@ -65,5 +65,5 @@ If you want to use another implementation of DI container you must specify it in
 
 ## Transactions
 
-If you want to use [transaction proxies](Transactions.md) your own container implementation should also implement
+If you want to use [transaction proxies](https://github.com/ReactiveBIM/RxBim/wiki/Transactions) your own container implementation should also implement
 the `ITransactionProxyProvider` interface.

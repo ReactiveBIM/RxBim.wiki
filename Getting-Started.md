@@ -12,7 +12,7 @@ via `nuke` command. Install `RxBim.Nuke.Revit` or `RxBim.Nuke.Autocad` package
 
 #### Install templates
 
-The framework provides project [templates](Templates.md) for creating external applications and commands for CAD/BIM
+The framework provides project [templates](https://github.com/ReactiveBIM/RxBim/wiki/Templates) for creating external applications and commands for CAD/BIM
 software. Install template pack package: `dotnet new --install RxBim.Templates`.
 
 #### Create new project
@@ -27,17 +27,17 @@ of:
 
 ## Manual bootstrapping
 
-If you want bootstrap your project manually look at special [topic](ManualBootstraping.md).
+If you want bootstrap your project manually look at special [topic](https://github.com/ReactiveBIM/RxBim/wiki/Manual-bootstraping).
 
 ## Whats next
 
 Read more about:
 
-- [Dependency injection](DependecyInjection.md)
-- How you can [configure](Configuration.md) you application or command
-- Adding [logs](Logs.md)
-- [Testing](Testing.md)
-- Integrating into [UI](UI.md) of CAD/BIM software
-- Using [transactions](Transactions.md)
-- Using [additional services and helpers](Tools.md) for your CAD/BIM software
-- [Build automation](Nuke.md) utilities
+- [Dependency injection](https://github.com/ReactiveBIM/RxBim/wiki/Dependecy-injection)
+- How you can [configure](https://github.com/ReactiveBIM/RxBim/wiki/Configuration) you application or command
+- Adding [logs](https://github.com/ReactiveBIM/RxBim/wiki/Logs)
+- [Testing](https://github.com/ReactiveBIM/RxBim/wiki/Testing)
+- Integrating into [UI](https://github.com/ReactiveBIM/RxBim/wiki/UI-integration) of CAD/BIM software
+- Using [transactions](https://github.com/ReactiveBIM/RxBim/wiki/Transactions)
+- Using [additional services and helpers](https://github.com/ReactiveBIM/RxBim/wiki/Tools) for your CAD/BIM software
+- [Build automation](https://github.com/ReactiveBIM/RxBim/wiki/Nuke) utilities

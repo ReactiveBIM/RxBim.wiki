@@ -12,7 +12,7 @@ Install two packages:
 Create a class, e.g. `MyApp`, which inherits the `RxBimApplication` class. The class should contains two
 methods `public PluginResult Start()` and `public PluginResult Shutdown()`
 (if you don't create any or both methods you will take an error at compile time, look at
-[ReactiveBIM Analyzers](Analysers.md)) section.
+[ReactiveBIM Analyzers](https://github.com/ReactiveBIM/RxBim/wiki/Analysers)) section.
 Look forward for example class:
 
  ```csharp
@@ -48,7 +48,7 @@ Install two packages:
 
 Create a class, e.g. `MyCmd`, which inherits the `RxBimCommand` class. The class should contains two
 methods `public PluginResult ExecuteCommand()`(if you don't create method you will take an
-error at compile time, look at [ReactiveBIM Analyzers](Analysers.md)) section. Look at example class:
+error at compile time, look at [ReactiveBIM Analyzers](https://github.com/ReactiveBIM/RxBim/wiki/Analysers)) section. Look at example class:
 
  ```csharp
 using Autodesk.Revit.Attributes;
@@ -81,7 +81,7 @@ Install two packages:
 Create a class, e.g. `MyApp`, which inherits the `RxBimApplication` class. The class should contains two
 methods `public PluginResult Start()` and `public PluginResult Shutdown()`
 (if you don't create any or both methods you will take an error at compile time, look at
-[ReactiveBIM Analyzers](Analysers.md)) section.
+[ReactiveBIM Analyzers](https://github.com/ReactiveBIM/RxBim/wiki/Analysers)) section.
 Look forward for example class:
 
  ```csharp
@@ -121,7 +121,7 @@ Install two packages:
 
 Create a class, e.g. `MyCmd`, which inherits the `RxBimCommand` class. The class should contains two
 methods `public PluginResult ExecuteCommand()`(if you don't create method you will take an
-error at compile time, look at [ReactiveBIM Analyzers](Analysers.md)) section. Look at example class:
+error at compile time, look at [ReactiveBIM Analyzers](https://github.com/ReactiveBIM/RxBim/wiki/Analysers)) section. Look at example class:
 
  ```csharp
 using Autodesk.AutoCAD.ApplicationServices.Core;

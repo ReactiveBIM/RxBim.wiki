@@ -1,6 +1,6 @@
 ## The DI container configuration
 
-The framework provides access for configuration dependencies in the [DI container](DependecyInjection.md). You should
+The framework provides access for configuration dependencies in the [DI container](https://github.com/ReactiveBIM/RxBim/wiki/Dependecy-injection). You should
 implement the `ICommandConfiguration` interface for commands or the `IApplicationConfiguration` interface for
 applications, the both interfaces contains only one method - ` void Configure(IContainer container);` - in this method
 will be passed the current instance of the DI container. You can register dependencies using extension methods
