@@ -40,7 +40,7 @@ In Release configuration `BuildMsi` and `BuildInnoExe` targets sign assembly (an
 
 The framework supports the following properties to the project file:
 
-- MsiFilePrefix - adds a prefix to the file name of the installation package.
+- InstallFilePrefix - adds a prefix to the file name of the installation package.
 - ProductVersion - adds a prefix to the version in the file name of the installation package.
 - SetupIcon - sets the icon to the installation package.
 - UninstallIcon - sets the icon for the delete file and the row in the Windows application list.
