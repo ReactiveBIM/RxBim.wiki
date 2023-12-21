@@ -1,16 +1,11 @@
-﻿The framework provides access to a DI container with `IContainer` abstraction. Currently the framework provides two
-implementation of `IContainer`:
-
-- [**Simple Injector**](https://simpleinjector.org/)
-- [**Service
-  Provider**](https://docs.microsoft.com/ru-ru/dotnet/api/microsoft.extensions.dependencyinjection.serviceprovider?view=dotnet-plat-ext-6.0)
+﻿The framework provides access to a DI container with `IContainer` abstraction. Currently the framework provides only [**Service Provider**](https://docs.microsoft.com/ru-ru/dotnet/api/microsoft.extensions.dependencyinjection.serviceprovider?view=dotnet-plat-ext-6.0)
+implementation of `IContainer`.
 
 ## Installation
 
-To use one of this implementations just install the corresponding package:
+To use DI container just install the corresponding package:
 
-- `dotnet add package RxBim.Di.SimpleInjector`
-- `dotnet add package RxBim.Di.ServiceProvider`
+- `dotnet add package RxBim.Di`
 
 ## Usage
 
@@ -62,8 +57,3 @@ If you want to use another implementation of DI container you must specify it in
 
 - Implement the `IContainer` interface.
 - Implement the `IContainerResolver` interface to specify the framework how to initialize the container.
-
-## Transactions
-
-If you want to use [transaction proxies](https://github.com/ReactiveBIM/RxBim/wiki/Transactions) your own container implementation should also implement
-the `ITransactionProxyProvider` interface.
