@@ -7,7 +7,6 @@
 - [Logs](https://github.com/ReactiveBIM/RxBim/wiki/Logs)
 - [Nuke](https://github.com/ReactiveBIM/RxBim/wiki/Nuke)
 - [Templates](https://github.com/ReactiveBIM/RxBim/wiki/Templates)
-- [Transactions](https://github.com/ReactiveBIM/RxBim/wiki/Transactions)
 - [Testing](https://github.com/ReactiveBIM/RxBim/wiki/Testing)
 - [UI](https://github.com/ReactiveBIM/RxBim/wiki/UI-integration)
 - [Tools](https://github.com/ReactiveBIM/RxBim/wiki/Tools)
