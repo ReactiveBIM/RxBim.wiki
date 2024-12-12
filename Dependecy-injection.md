@@ -1,5 +1,4 @@
-﻿The framework provides access to a DI container with `IContainer` abstraction. Currently the framework provides only [**Service Provider**](https://docs.microsoft.com/ru-ru/dotnet/api/microsoft.extensions.dependencyinjection.serviceprovider?view=dotnet-plat-ext-6.0)
-implementation of `IContainer`.
+﻿The framework provides access to a DI container with [**Service Provider**](https://docs.microsoft.com/ru-ru/dotnet/api/microsoft.extensions.dependencyinjection.serviceprovider?view=dotnet-plat-ext-6.0).
 
 ## Installation
 
@@ -50,10 +49,3 @@ public class MyCmd : RxBimCommand
     }
 } 
 ```
-
-## Custom DI container implementation
-
-If you want to use another implementation of DI container you must specify it in two steps:
-
-- Implement the `IContainer` interface.
-- Implement the `IContainerResolver` interface to specify the framework how to initialize the container.
